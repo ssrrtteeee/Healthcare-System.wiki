@@ -4,4 +4,4 @@
 
 ### User Stories
 
-* As a nurse, I want to be able to login to 
+* As a nurse, I want to be able to login, so that I can access the application.
