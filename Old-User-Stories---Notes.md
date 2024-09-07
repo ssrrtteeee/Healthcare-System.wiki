@@ -3,7 +3,7 @@
 * Is active and inactive patients worth a user story? Decided it shouldn't since patient user stories are not included.
 * It doesn't specify how appointment information is found for a patient, though it can maybe be assumed that it can be found when searching for a patients information.
 
-
+###Old User Stories
 * As a nurse, I want to be able to login, so that I can access the application.
 -------
 * As a nurse, I want to be able to create a patient record, so that I can .
