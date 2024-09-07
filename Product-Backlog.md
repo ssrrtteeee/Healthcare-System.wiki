@@ -9,6 +9,7 @@
 * As a nurse, I want to be able to login, so that I can access the application.
 
 
+
 * As a nurse, I want to be able to create a patient record, so that I can .
 * As a nurse, I want to be able to make a appointment for a patient, so that I can .
 * As a nurse, I want to be able to record a patients information for routine checks in a visit, so that I can .
@@ -21,6 +22,7 @@
 * As a nurse, I want to be able to update a appointment before the appointment date, so that I can .
 * As a nurse, I want to be able to view visit information, so that I can .
 * As a nurse, I want to be able to edit the visit information before the final diagnosis is made, so that I can .
+
 
 
 * As a admin, I want to be able to login, so that I can access admin part of the application.
