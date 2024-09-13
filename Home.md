@@ -7,6 +7,6 @@ The purpose of this project is to develop a health care system for a clinic. Thr
 
 Team Members:
 
-Stefan - sremsha1@my.westga.edu
+Stefan Remshagen - sremsha1@my.westga.edu
 
-Jacob -  jw00358@my.westga.edu
+Jacob Wilson -  jw00358@my.westga.edu
