@@ -5,7 +5,7 @@ The purpose of this project is to develop a health care system for a clinic. Thr
  * Administrators can directly get data with SQL queries and retrieve information on all visits performed within a selected timeframe.
 
 
-## Team Members:
+### Team Members:
 
 Stefan Remshagen - sremsha1@my.westga.edu
 
