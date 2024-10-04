@@ -1,4 +1,4 @@
-## Welcome to the Healthcare-System wiki!
+Welcome to the Healthcare-System wiki!
 
 The purpose of this project is to develop a health care system for a clinic. Through this health care system: 
 * Nurses can make appointments for patients, record a patients information for routine checks, order lab tests and save the results, record a doctors diagnosis, and search for and edit a patient personal information, appointment information, and visit information.
