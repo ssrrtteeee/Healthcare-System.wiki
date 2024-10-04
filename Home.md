@@ -10,3 +10,6 @@ Team Members:
 Stefan Remshagen - sremsha1@my.westga.edu
 
 Jacob Wilson -  jw00358@my.westga.edu
+
+Relational Schema Diagram/Relational Schema
+[iteration1DB-StefanRemshagen-JacobWilson.pdf](https://github.com/user-attachments/files/17264510/iteration1DB-StefanRemshagen-JacobWilson.pdf)
