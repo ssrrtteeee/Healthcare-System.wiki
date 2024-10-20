@@ -24,6 +24,6 @@ Actual time -
 
 ## Set up the DB to match previous design specifications.
 
-Estimated time - 
+Estimated time - 2 hours
 
-Actual time -
+Actual time - 1 hour 40 minutes
