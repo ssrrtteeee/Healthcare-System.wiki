@@ -15,3 +15,7 @@ Actual time -
 patient information should be loaded automatically for the update.
 Estimated time - 
 Actual time -
+
+Set up the DB to match previous design specifications.
+Estimated time - 
+Actual time -
