@@ -3,9 +3,15 @@
 ### login/logout 
 (right now the passwords can be plain text, but you will need to hash them in later iterations).
 Please make sure to display the full name as well as the user name/id of the nurses who logged in on all the views.
+Estimated time - 
+Actual time -
 
 ### register a patient
 use dropdownbox for gender, state, perform proper field validation on zip, phone number, etc.
+Estimated time - 
+Actual time -
 
 ### edit a patient
 patient information should be loaded automatically for the update.
+Estimated time - 
+Actual time -
