@@ -4,16 +4,16 @@
 (right now the passwords can be plain text, but you will need to hash them in later iterations).
 Please make sure to display the full name as well as the user name/id of the nurses who logged in on all the views.
 
-Estimated time - 
+Estimated time - 7 hours
 
-Actual time -
+Actual time - 5 hours
 
 ## Register a patient
 use dropdownbox for gender, state, perform proper field validation on zip, phone number, etc.
 
-Estimated time - 
+Estimated time - 4 horus
 
-Actual time -
+Actual time - 3 hours
 
 ## Edit a patient
 patient information should be loaded automatically for the update.
