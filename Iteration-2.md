@@ -10,11 +10,11 @@ Create UI Actual time - 40 minutes
 
 Create View Estimated time - 1 hour
 
-Create View Actual time - 1 hour and 30 minutes
+Create View Actual time - 2 hours
 
 Create View Model Estimated time - 1 hour
 
-Create View Model Actual time - 1 hour
+Create View Model Actual time - 40 minutes
 
 Create Model Estimated time - 1 hour
 
