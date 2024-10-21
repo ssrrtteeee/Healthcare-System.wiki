@@ -27,9 +27,25 @@ Create DB Access Actual time - 2 hours
 ## Register a patient
 use dropdownbox for gender, state, perform proper field validation on zip, phone number, etc.
 
-Estimated time - 4 hours
+Create UI Estimated time - 1 hour
 
-Actual time - 4 hours
+Create UI Actual time - 1 hour
+
+Create View Estimated time - 1 hour
+
+Create View Actual time - 1 hour
+
+Create View Model Estimated time - 1 hour
+
+Create View Model Actual time - 0
+
+Create Model Estimated time - 1 hour
+
+Create Model Actual time - 30 minutes
+
+Create DB Access Estimated time - 1 hour
+
+Create DB Access Actual time - 30 hours
 
 ## Edit a patient
 patient information should be loaded automatically for the update.
