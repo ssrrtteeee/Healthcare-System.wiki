@@ -18,7 +18,7 @@ Create View Model Actual time - 40 minutes
 
 Create Model Estimated time - 1 hour
 
-Create Model Actual time - 30 minutes
+Create Model Actual time - 20 minutes
 
 Create DB Access Estimated time - 1 hour
 
