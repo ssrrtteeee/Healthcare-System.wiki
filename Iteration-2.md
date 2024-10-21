@@ -18,7 +18,7 @@ Actual time - 5 hours
 ## Edit a patient
 patient information should be loaded automatically for the update.
 
-Estimated time - 
+Estimated time - 5 hours
 
 Actual time -
 
