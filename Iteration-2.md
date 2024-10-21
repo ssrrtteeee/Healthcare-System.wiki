@@ -6,7 +6,7 @@ Please make sure to display the full name as well as the user name/id of the nur
 
 Create UI Estimated time - 1 hour
 
-Create UI Actual time - 40 minutes
+Create UI Actual time - 1 hour
 
 Create View Estimated time - 1 hour
 
