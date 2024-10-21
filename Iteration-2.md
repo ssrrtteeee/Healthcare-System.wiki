@@ -11,7 +11,7 @@ Actual time - 5 hours
 ## Register a patient
 use dropdownbox for gender, state, perform proper field validation on zip, phone number, etc.
 
-Estimated time - 4 horus
+Estimated time - 4 hours
 
 Actual time - 3 hours
 
