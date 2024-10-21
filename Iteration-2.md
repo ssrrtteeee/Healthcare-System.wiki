@@ -6,7 +6,7 @@ Please make sure to display the full name as well as the user name/id of the nur
 
 Estimated time - 7 hours
 
-Actual time - 5 hours
+Actual time - 6 hours
 
 ## Register a patient
 use dropdownbox for gender, state, perform proper field validation on zip, phone number, etc.
