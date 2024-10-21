@@ -13,7 +13,7 @@ use dropdownbox for gender, state, perform proper field validation on zip, phone
 
 Estimated time - 4 hours
 
-Actual time - 3 hours
+Actual time - 5 hours
 
 ## Edit a patient
 patient information should be loaded automatically for the update.
