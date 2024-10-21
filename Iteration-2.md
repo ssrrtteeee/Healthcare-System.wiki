@@ -4,9 +4,25 @@
 (right now the passwords can be plain text, but you will need to hash them in later iterations).
 Please make sure to display the full name as well as the user name/id of the nurses who logged in on all the views.
 
-Estimated time - 7 hours
+Create UI Estimated time - 1 hours
 
-Actual time - 6 hours
+Create UI Actual time - 0.5 hours
+
+Create View Estimated time - 1 hours
+
+Create View Actual time - 1 hours
+
+Create View Model Estimated time - 1 hours
+
+Create View Model Actual time - 1 hours
+
+Create Model Estimated time - 1 hours
+
+Create Model Actual time - 1 hours
+
+Create DB Access Estimated time - 1 hours
+
+Create DB Access Actual time - 1 hours
 
 ## Register a patient
 use dropdownbox for gender, state, perform proper field validation on zip, phone number, etc.
