@@ -2,39 +2,39 @@
 
 ## Schedule Appointment 
 
-Create UI Estimated time - 1 hour Actual time - 1 hour
+Create UI Estimated time - 1 hour Actual time - 0 hour
 
-Create View Estimated time - 1 hour Actual time - 2 hours
+Create View Estimated time - 1 hour Actual time - 0 hours
 
-Create View Model Estimated time - 1 hour Actual time - 40 minutes
+Create View Model Estimated time - 1 hour Actual time - 0 hour
 
-Create Model Estimated time - 1 hour Actual time - 20 minutes
+Create Model Estimated time - 1 hour Actual time - 0 hour
 
-Create DB Access Estimated time - 1 hour Access Actual time - 2 hours
+Create DB Access Estimated time - 1 hour Access Actual time - 0 hour
 
 ## Record Routine Checkup
 
-Create UI Estimated time - 1 hour Actual time - 1 hour
+Create UI Estimated time - 1 hour Actual time - 0 hour
 
-Create View Estimated time - 1 hour Actual time - 2 hours
+Create View Estimated time - 1 hour Actual time - 0 hour
 
-Create View Model Estimated time - 1 hour Actual time - 40 minutes
+Create View Model Estimated time - 1 hour Actual time - 0 hour
 
-Create Model Estimated time - 1 hour Actual time - 20 minutes
+Create Model Estimated time - 1 hour Actual time - 0 hour
 
-Create DB Access Estimated time - 1 hour Access Actual time - 2 hours
+Create DB Access Estimated time - 1 hour Access Actual time - 0 hour
 
 ## Search For Patient
 
-Create UI Estimated time - 1 hour Actual time - 1 hour
+Create UI Estimated time - 1 hour Actual time - 10 hour
 
-Create View Estimated time - 1 hour Actual time - 2 hours
+Create View Estimated time - 1 hour Actual time - 0 hour
 
-Create View Model Estimated time - 1 hour Actual time - 40 minutes
+Create View Model Estimated time - 1 hour Actual time - 0 hour
 
-Create Model Estimated time - 1 hour Actual time - 20 minutes
+Create Model Estimated time - 1 hour Actual time - 0 hour
 
-Create DB Access Estimated time - 1 hour Access Actual time - 2 hours
+Create DB Access Estimated time - 1 hour Access Actual time - 0 hour
 
 ## Updated Diagram
 
