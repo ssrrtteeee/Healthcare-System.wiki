@@ -4,9 +4,9 @@
 
 Create UI Estimated time - 1 hour Actual time - .5 hour
 
-Create View Estimated time - 1 hour Actual time - 1 hours
+Create View Estimated time - 2 hour Actual time - 1.5 hours
 
-Create View Model Estimated time - 1 hour Actual time - 1 hour
+Create View Model Estimated time - 2 hour Actual time - 1.5 hour
 
 Create Model Estimated time - 1 hour Actual time - .5 hour
 
@@ -14,15 +14,15 @@ Create DB Access Estimated time - 1 hour Access Actual time - .5 hour
 
 ## Record Routine Checkup
 
-Create UI Estimated time - 1 hour Actual time - 40 minutes
+Create UI Estimated time - .5 hour Actual time - 40 minutes
 
-Create View Estimated time - 1 hour Actual time - 40 minutes
+Create View Estimated time - .5 hour Actual time - 40 minutes
 
-Create View Model Estimated time - 1 hour Actual time - 0 minutes
+Create View Model Estimated time - .5 hour Actual time - 0 minutes
 
-Create Model Estimated time - 1 hour Actual time - 20 minutes
+Create Model Estimated time - .5 hour Actual time - 20 minutes
 
-Create DB Access Estimated time - 1 hour Access Actual time - 20 minutes
+Create DB Access Estimated time - .5 hour Access Actual time - 20 minutes
 
 ## Search For Patient
 
