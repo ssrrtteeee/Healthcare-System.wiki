@@ -28,9 +28,9 @@ Create DB Access Estimated time - 1 hour Access Actual time - 1 hour
 
 Create UI Estimated time - 1 hour Actual time - 1 hour
 
-Create View Estimated time - 1 hour Actual time - 1 hours
+Create View Estimated time - 1 hour Actual time - 1.5 hours
 
-Create View Model Estimated time - 1 hour Actual time - 1 hour
+Create View Model Estimated time - 1 hour Actual time - 1.5 hour
 
 Create Model Estimated time - 1 hour Actual time - 1 hour
 
